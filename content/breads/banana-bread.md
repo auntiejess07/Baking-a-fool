@@ -70,8 +70,8 @@ Very ripe bananas contribute sweetness and moisture. Avoid beating the batter af
 
   
 
-- [[breads/buttermilk-biscuits|Buttermilk Biscuits]] — another recipe in this category.
+[[breads/buttermilk-biscuits|Buttermilk Biscuits]] — another recipe in this category.
 
-- [[cakes-and-cupcakes/carrot-cake|Carrot Cake]] — compare a different baking technique or serving option.
+[[cakes-and-cupcakes/carrot-cake|Carrot Cake]] — compare a different baking technique or serving option.
 
-- [[breads/index|Back to category]]
+[[breads/index|Back to all Breads]]

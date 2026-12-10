@@ -24,6 +24,11 @@ Each recipe belongs to one main category based on the type of baked good.
 
 
 
+## About Me
+
+[[content/about/index|All About Me]]
+
+
 ## For Funsies
 Explore baking recipes from 1917 in this vintage cookbook from the Library of Congress.
 

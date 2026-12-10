@@ -68,8 +68,8 @@ Milk should feel comfortably warm rather than hot. A dough that is slightly tack
 
   
 
-- [[breads/banana-bread|Banana Bread]] — another recipe in this category.
+[[breads/banana-bread|Banana Bread]] — another recipe in this category.
 
-- [[savory-baked-dishes/homemade-lasagna|Homemade Lasagna]] — compare a different baking technique or serving option.
+[[savory-baked-dishes/homemade-lasagna|Homemade Lasagna]] — compare a different baking technique or serving option.
 
-- [[breads/index|Back to category]]
+[[breads/index|Back to all Breads]]

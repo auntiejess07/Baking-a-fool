@@ -55,4 +55,4 @@ If the brownies seem raw after cooling, they probably needed more oven time. If 
 
 Compare the chocolate flavor with [[content/cookies-and-bars/chocolate-chip-cookies|Chocolate Chip Cookies]]. For a bright citrus bar with a completely different texture, see [[lemon-bars|Lemon Bars]].
 
-Return to the [[index|Cookies and Bars category]].
+Return to the [[content/cookies-and-bars/index|Cookies and Bars category]].

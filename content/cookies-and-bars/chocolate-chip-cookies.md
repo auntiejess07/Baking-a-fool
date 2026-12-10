@@ -55,4 +55,4 @@ A cookie that spreads into a thin puddle may have had overly warm butter or too 
 
 [[oatmeal-raisin-cookies|Oatmeal Raisin Cookies]] uses a similar drop-cookie method, while [[sugar-cookies|Sugar Cookies]] are better when you want a shape that holds its edges.
 
-Return to the [[index|Cookies and Bars category]].
+Return to the [[content/cookies-and-bars/index|Cookies and Bars category]].

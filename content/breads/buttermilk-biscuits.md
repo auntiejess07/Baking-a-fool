@@ -66,8 +66,8 @@ Cold butter produces pockets of steam that separate the layers. Twisting the cut
 
   
 
-- [[breads/homemade-dinner-rolls|Homemade Dinner Rolls]] — another recipe in this category.
+[[breads/homemade-dinner-rolls|Homemade Dinner Rolls]] — another recipe in this category.
 
-- [[pastries/butter-croissants|Butter Croissants]] — compare a different baking technique or serving option.
+[[pastries/butter-croissants|Butter Croissants]] — compare a different baking technique or serving option.
 
-- [[breads/index|Back to category]]
+[[breads/index|Back to all Breads]]

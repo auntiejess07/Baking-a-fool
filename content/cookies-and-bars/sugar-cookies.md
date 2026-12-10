@@ -53,4 +53,4 @@ If your shapes spread, the dough may have been too warm. If the cookies are toug
 
 For a softer scoop-and-bake cookie, try [[content/cookies-and-bars/chocolate-chip-cookies|Chocolate Chip Cookies]]. For another shareable dessert that can be cut into neat squares, visit [[lemon-bars|Lemon Bars]].
 
-Return to the [[index|Cookies and Bars category]].
+Return to the [[content/cookies-and-bars/index|Cookies and Bars category]].

@@ -57,4 +57,4 @@ If cookies crumble, check whether the oats or flour were overmeasured. If they s
 
 See [[content/cookies-and-bars/chocolate-chip-cookies|Chocolate Chip Cookies]] for another classic drop cookie. If you want a cookie you can roll and decorate instead, try [[sugar-cookies|Sugar Cookies]].
 
-Return to the [[index|Cookies and Bars category]].
+Return to the [[content/cookies-and-bars/index|Cookies and Bars category]].

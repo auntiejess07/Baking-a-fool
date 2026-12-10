@@ -12,7 +12,7 @@ date: 2026-12-08
 
   
 
-Layer cakes, sheet cakes, and cupcakes belong here.
+Cakes and cupcakes are the perfect way to celebrate special occasions or simply satisfy a sweet tooth. From rich, decadent chocolate cakes to light, fluffy cupcakes topped with delicious frosting, the possibilities are endless! These simple, easy-to-follow recipes make creating beautiful and delicious homemade treats fun for the whole family.
 
   
 

@@ -55,4 +55,4 @@ If the filling is runny after chilling, it may have been underbaked. If the crus
 
 If you like desserts that can be sliced into squares, explore [[fudgy-brownies|Fudgy Brownies]]. For a cookie that can be cut into decorative shapes, see [[sugar-cookies|Sugar Cookies]].
 
-Return to the [[index|Cookies and Bars category]].
+Return to the [[content/cookies-and-bars/index|Cookies and Bars category]].
