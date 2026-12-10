@@ -14,7 +14,7 @@ tags:
 
 # Fresh Fruit Tart
 
-  
+  ![Fruit tart topped with berries and kiwi](../assets/fresh-fruit-tart.jpg)
 
 ## Recipe at a glance
 

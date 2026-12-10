@@ -9,7 +9,7 @@ tags:
 
 # Pumpkin Pie - A Holiday Favorite!
 
-  
+  ![Pumpkin pie slice topped with whipped cream](../assets/pumpkin-pie.jpg)
 
 ## Recipe at a glance
 

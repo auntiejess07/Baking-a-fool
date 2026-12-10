@@ -35,3 +35,6 @@ Explore baking recipes from 1917 in this vintage cookbook from the Library of Co
 [[assets/eggless-recipe-book.pdf|Eggless Recipe Book for Cakes, Cookies, Muffins, and Desserts]]
 
 Source: [Library of Congress](https://www.loc.gov/item/17017762/)
+
+
+[[references]]

@@ -14,7 +14,7 @@ tags:
 
 # Vanilla Cupcakes
 
-  
+  ![Vanilla cupcakes with swirled frosting and sprinkles](../assets/vanilla-cupcakes.jpg)
 
 ## Recipe at a glance
 

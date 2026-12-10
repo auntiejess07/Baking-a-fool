@@ -14,7 +14,7 @@ tags:
 
 # Apple Turnovers
 
-  
+  ![Flaky apple turnovers with icing](../assets/apple-turnovers.jpg)
 
 ## Recipe at a glance
 

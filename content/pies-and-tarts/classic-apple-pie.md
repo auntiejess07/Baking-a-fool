@@ -14,7 +14,7 @@ tags:
 
 # Classic Apple Pie
 
-  
+  ![Golden lattice crust apple pie](../assets/classic-apple-pie.jpg)
 
 ## Recipe at a glance
 

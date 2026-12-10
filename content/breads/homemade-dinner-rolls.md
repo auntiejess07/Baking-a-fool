@@ -14,7 +14,7 @@ tags:
 
 # Homemade Dinner Rolls
 
-  
+![Golden dinner rolls in a baking pan](../assets/homemade-dinner-rolls.jpg)  
 
 ## Recipe at a glance
 

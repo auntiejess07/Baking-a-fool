@@ -14,7 +14,7 @@ tags:
 
 # Butter Croissants
 
-  
+  ![Golden croissants on a cooling rack](../assets/butter-croissants.jpg)
 
 ## Recipe at a glance
 

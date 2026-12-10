@@ -14,7 +14,7 @@ tags:
 
 # Chicken and Broccoli Casserole
 
-  
+  ![Chicken and broccoli casserole with a golden topping](../assets/chicken-and-broccoli-casserole.jpg)
 
 ## Recipe at a glance
 

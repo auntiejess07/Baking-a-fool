@@ -14,7 +14,7 @@ tags:
 
 # Carrot Cake
 
-  
+  ![Carrot cake slice with cream cheese frosting and nuts](../assets/carrot-cake.jpg)
 
 ## Recipe at a glance
 

@@ -1,9 +1,5 @@
 ---
-
 title: Cakes and Cupcakes
-
-date: 2026-12-08
-
 ---
 
   

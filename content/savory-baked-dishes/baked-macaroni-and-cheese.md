@@ -14,7 +14,7 @@ tags:
 
 # Baked Macaroni and Cheese
 
-  
+![Baked macaroni and cheese with a golden topping](../assets/baked-macaroni-and-cheese.jpg)  
 
 ## Recipe at a glance
 

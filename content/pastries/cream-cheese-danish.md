@@ -14,7 +14,7 @@ tags:
 
 # Cream Cheese Danish
 
-  
+  ![Cream cheese Danish with icing](../assets/cream-cheese-danish.jpg)
 
 ## Recipe at a glance
 

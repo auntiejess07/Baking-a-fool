@@ -14,7 +14,7 @@ tags:
 
 # Homemade Lasagna
 
-  
+  ![Layered lasagna with melted cheese](../assets/homemade-lasagna.jpg)
 
 ## Recipe at a glance
 

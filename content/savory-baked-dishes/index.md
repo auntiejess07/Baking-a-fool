@@ -1,9 +1,5 @@
 ---
-
 title: Savory Baked Dishes
-
-date: 2026-12-08
-
 ---
 
   

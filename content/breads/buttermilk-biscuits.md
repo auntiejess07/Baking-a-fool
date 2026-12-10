@@ -14,7 +14,7 @@ tags:
 
 # Buttermilk Biscuits
 
-  
+  ![Golden flaky biscuits stacked together](../assets/buttermilk-biscuits.jpg)
 
 ## Recipe at a glance
 

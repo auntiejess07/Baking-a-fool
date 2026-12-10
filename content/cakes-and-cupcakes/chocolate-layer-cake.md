@@ -14,7 +14,7 @@ tags:
 
 # Chocolate Layer Cake
 
-  
+  ![Chocolate layer cake with chocolate frosting](../assets/chocolate-layer-cake.jpg)
 
 ## Recipe at a glance
 

@@ -1,20 +1,13 @@
 ---
-
 title: Banana Bread
-
 date: 2026-12-08
-
 tags:
-
- - breads
-
+  - breads
 ---
 
-  
+  # Banana Bread
 
-# Banana Bread
-
-  
+  ![Sliced banana bread on a wooden board](../assets/banana-bread.jpg)
 
 ## Recipe at a glance
 
