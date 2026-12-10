@@ -26,7 +26,7 @@ Each recipe belongs to one main category based on the type of baked good.
 
 ## About Me
 
-[[content/about/index|All About Me]]
+[[about-me|All About Me]]
 
 
 ## For Funsies
